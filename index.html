@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Монтаж вертикальных роликов</title>
+<meta name="claude:search" content="Портфолио монтажёра вертикальных видео: шесть роликов для Reels, Shorts и TikTok. Нажмите на обложку, и ролик откроется в плеере, стрелки листают дальше. Ниже описаны два формата работы и порядок заказа. Красный первый экран с рядом обложек, дальше белая страница. Также: витрина, шоурил, примеры работ.">
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;600&family=Unbounded:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#171313);--ink:light-dark(#1b1413,#f6efed);--soft:light-dark(#5e504d,#c3b4b0);--line:light-dark(#dccfcb,#43332f);--red:light-dark(#c5281b,#9f2016);--mark:light-dark(#c5281b,#ff8a78)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Golos Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Unbounded,"Golos Text",system-ui,sans-serif;font-weight:600;line-height:1.1;margin:0;text-wrap:balance}
+p{margin:0}
+header,main section{padding:clamp(28px,4vw,56px) max(16px,calc((100vw - 1240px)/2),4vw)}
+header{background:var(--red);color:#fff}
+h1{font-size:clamp(29px,4.6vw,50px)}
+header>p{max-width:56ch;margin:14px 0 clamp(22px,3vw,34px);font-size:18px}
+.reels{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:20px 14px;align-items:start}
+.reels button{display:block;width:100%;padding:0;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.shot{position:relative;display:block;aspect-ratio:9/16;border-radius:10px;overflow:hidden;background:#3a0d08;box-shadow:0 10px 24px #4a0c0666}
+.shot img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .25s}
+button:hover .shot img{transform:scale(1.035)}
+.shot span{position:absolute;left:6px;bottom:6px;width:24px;height:24px;padding-left:2px;border-radius:50%;background:#fff;display:grid;place-items:center}
+.shot svg{width:11px;height:12px;fill:#c5281b}
+.reels b{display:block;margin-top:10px;line-height:1.25;font-weight:600}
+.reels small{display:block;margin-top:3px;font-size:14px;line-height:1.35}
+:focus-visible{outline:3px solid currentColor;outline-offset:4px;border-radius:10px}
+h2{font-size:clamp(23px,3vw,32px);margin-bottom:26px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,72px)}
+h3{font-size:20px;margin-bottom:10px}
+.two p{color:var(--soft);max-width:52ch}
+.steps{border-top:1px solid var(--line)}
+ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+li{border-top:4px solid var(--mark);padding-top:14px;color:var(--soft)}
+li b{display:block;color:var(--ink);font-size:18px;margin-bottom:4px}
+footer{background:var(--red);color:#fff;padding:32px max(16px,calc((100vw - 1240px)/2),4vw);font-size:18px}
+dialog{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:12px;border:0;background:#120c0b;color:#fff}
+dialog[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:10px;justify-items:center}
+dialog video{height:100%;max-width:100%;aspect-ratio:9/16;background:#000;border-radius:8px}
+.bar{width:min(100%,560px);display:flex;gap:10px;justify-content:space-between;align-items:center}
+.bar button{min-width:44px;min-height:44px;padding:0 16px;border:1px solid #ffffff66;border-radius:99px;background:none;color:#fff;font:600 16px "Golos Text",system-ui,sans-serif;cursor:pointer}
+.bar button:hover{background:#ffffff22}
+@media(max-width:900px){.reels{grid-template-columns:repeat(3,minmax(0,1fr))}ol{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.reels{grid-template-columns:1fr 1fr}.two{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.shot img{transition:none}button:hover .shot img{transform:none}}
+</style>
+</head>
+<body>
+<header>
+<h1>Монтирую вертикальные ролики</h1>
+<p>Для Reels, Shorts и TikTok. Беру ваши исходники или делаю ролик с нуля, без съёмки. В монтаже больше 5 лет.</p>
+<div class="reels" id="reels"></div>
+</header>
+<main>
+<section>
+<h2>Два варианта работы</h2>
+<div class="two">
+<div><h3>Из ваших исходников</h3><p>Вы снимаете хоть на телефон. Я убираю паузы и лишнее, выравниваю цвет, чищу голос, ставлю субтитры, графику и звуки.</p></div>
+<div><h3>С нуля, без съёмки</h3><p>Нужна только тема. Пишу сценарий, делаю озвучку, рисую анимацию и собираю готовый ролик. Подходит, если некому сниматься.</p></div>
+</div>
+</section>
+<section class="steps">
+<h2>Как проходит заказ</h2>
+<ol>
+<li><b>Задача</b>Вы присылаете исходники или тему и пример, который нравится.</li>
+<li><b>Первый вариант</b>Собираю ролик целиком, со звуком и графикой.</li>
+<li><b>Правки</b>Два круга правок входят в цену. Удобнее всего писать по секундам.</li>
+<li><b>Готовый файл</b>Вертикальное видео 1080×1920, можно сразу публиковать.</li>
+</ol>
+</section>
+</main>
+<footer>Хотите такой же ролик? Напишите мне в Телеграм: <a href="https://t.me/sadvfx" style="color:#fff;font-weight:600">@sadvfx</a></footer>
+<dialog id="player" aria-labelledby="name">
+<div class="bar"><b id="name"></b><button id="close" type="button">Закрыть</button></div>
+<video id="video" controls playsinline preload="none"></video>
+<div class="bar"><button id="prev" type="button">Назад</button><span id="note" role="status"></span><button id="next" type="button">Дальше</button></div>
+</dialog>
+<script>
+{
+const reels=[
+['clinic','1:07','Автоматизация клиники','Анимация без съёмки, озвучка, звук'],
+['doctor','1:32','Врач о препаратах','Нарезка, цвет, субтитры, плашки'],
+['shop','0:56','Магазин парфюмерии','Каталог, чат и CRM в анимации'],
+['football','0:35','Почему Бекхэм носил 23-й','История на архивных фото'],
+['rail','0:31','Аренда площадки','Обычная съёмка, титры и графика'],
+['dental','0:04','Импланты','Короткая реклама стоматологии']
+];
+const $=id=>document.getElementById(id),box=$('reels'),dlg=$('player'),vid=$('video');
+let now=0;
+box.innerHTML=reels.map(([f,t,n,d],i)=>`<button type="button" id="reel-${f}" data-i="${i}" aria-label="Смотреть: ${n}, ${t}"><span class="shot"><img src="${f}.jpg" alt="" width="540" height="960"><span><svg viewBox="0 0 11 12" aria-hidden="true"><path d="M0 0l11 6-11 6z"/></svg></span></span><b>${n}</b><small>${t}. ${d}</small></button>`).join('');
+const show=i=>{
+  now=(i+reels.length)%reels.length;
+  const [f,,n]=reels[now];
+  $('name').textContent=n;$('note').textContent='';
+  vid.poster=f+'.jpg';vid.src=f+'.mp4';
+  if(!dlg.open)dlg.showModal();
+  vid.play().catch(()=>{});
+};
+box.addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(+b.dataset.i)});
+$('prev').addEventListener('click',()=>show(now-1));
+$('next').addEventListener('click',()=>show(now+1));
+$('close').addEventListener('click',()=>dlg.close());
+dlg.addEventListener('close',()=>vid.pause());
+dlg.addEventListener('keydown',e=>{if(e.target===vid)return;if(e.key==='ArrowRight')show(now+1);if(e.key==='ArrowLeft')show(now-1)});
+vid.addEventListener('error',()=>{$('note').textContent='Видео не загрузилось'});
+}
+</script>
+</body>
+</html>
